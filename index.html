@@ -30,6 +30,15 @@ h2{margin:36px 0 12px;font-size:1.4rem}.skills{display:flex;flex-wrap:wrap;gap:8
 footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--mut);font-size:.92rem}
 footer a{color:var(--acc)}
 @media(max-width:480px){h1{font-size:1.9rem}.wrap{padding:16px 14px 36px}}
+/* No blue flash (Dec 12, 2026): no tap highlight/default outline; brand ring for keyboard only */
+*{-webkit-tap-highlight-color:transparent}
+a,button,[role="button"],[tabindex]{-webkit-tap-highlight-color:transparent}
+:focus:not(:focus-visible){outline:none}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;box-shadow:0 0 0 5px color-mix(in srgb,var(--acc) 22%,transparent)}
+a,.btn{transition:transform .15s ease,opacity .15s ease,box-shadow .15s ease,background-color .15s ease}
+.btn:active{transform:scale(.97);opacity:.92}
+a:active{opacity:.75}
+@media(prefers-reduced-motion:reduce){a,.btn{transition:none}.btn:active{transform:none}}
 </style>
 </head>
 <body>
