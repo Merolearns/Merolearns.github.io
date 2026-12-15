@@ -12,14 +12,16 @@
 <meta property="og:url" content="https://merolearns.github.io/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <style>
-:root{--bg:#f8fafc;--card:#fff;--ink:#0f172a;--mut:#475569;--acc:#1d4ed8;--line:#e2e8f0}
+:root{--bg:#f8fafc;--card:#fff;--ink:#0f172a;--mut:#475569;--acc:#1d4ed8;--solid:#1d4ed8;--line:#e2e8f0}
 @media(prefers-color-scheme:dark){:root{--bg:#020617;--card:#0f172a;--ink:#f1f5f9;--mut:#94a3b8;--acc:#60a5fa;--line:#1e293b}}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
 .wrap{max-width:960px;margin:0 auto;padding:24px 20px 48px}
 header{padding:40px 0 8px}h1{font-size:2.4rem;margin:0 0 6px}.head{font-size:1.1rem;color:var(--mut);margin:0 0 14px}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
 .btn{display:inline-block;padding:9px 16px;border:1px solid var(--acc);border-radius:999px;color:var(--acc);text-decoration:none;font-weight:600}
-.btn.solid{background:var(--acc);color:#fff}
+.btn.solid{background:var(--solid);border-color:var(--solid);color:#fff}
+.skip{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.skip:focus{position:fixed;top:12px;left:12px;width:auto;height:auto;overflow:visible;clip:auto;clip-path:none;background:var(--card);color:var(--ink);padding:9px 16px;border-radius:999px;z-index:10;font-weight:600}
 h2{margin:36px 0 12px;font-size:1.4rem}.skills{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
 .skills li{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 12px;font-size:.92rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
@@ -42,6 +44,7 @@ a:active{opacity:.75}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to main content</a>
 <div class="wrap">
 <header>
 <h1>Amr Mahmoud</h1>
@@ -54,7 +57,7 @@ a:active{opacity:.75}
 <a class="btn" href="https://www.linkedin.com/in/amr-mahmoud-804a70330/">LinkedIn</a>
 </div>
 </header>
-
+<main id="main" tabindex="-1">
 <h2>Skills</h2>
 <ul class="skills">
 <li>Python (pandas)</li><li>SQL — joins, window functions</li><li>SQLite</li><li>REST APIs / JSON</li><li>Git / GitHub</li><li>Flask</li><li>Gemini API</li><li>pytest / Jest</li><li>Data cleaning, validation &amp; reconciliation</li><li>Dashboards &amp; BI reporting</li>
@@ -123,6 +126,7 @@ a:active{opacity:.75}
 <h2>Contact</h2>
 <p>Email: <a href="mailto:merojob11103@gmail.com">merojob11103@gmail.com</a> · <a href="resume.pdf">Resume (PDF)</a> · <a href="https://github.com/Merolearns">github.com/Merolearns</a> · <a href="https://www.linkedin.com/in/amr-mahmoud-804a70330/">LinkedIn</a></p>
 
+</main>
 <footer>
 <p>© 2026 Amr Mahmoud · Placentia, CA · <a href="https://github.com/Merolearns">GitHub</a> · <a href="https://www.linkedin.com/in/amr-mahmoud-804a70330/">LinkedIn</a> · <a href="mailto:merojob11103@gmail.com">merojob11103@gmail.com</a></p>
 <p>This site sets no cookies and runs no analytics. Hosted on GitHub Pages.</p>
